@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# 早期逆向研究材料（已完成使命）
+_research/

@@ -1,0 +1,39 @@
+{
+  "name": "@local/dsh-context-preserve",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "把被失败回合吞掉的用户指令补写回会话历史：凡是在 user/message 落盘前失败的回合，指令都会在结束回合后写回并持久化。",
+  "license": "MIT",
+  "author": "MadeSpark",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MadeSpark/dsh-context-preserve.git"
+  },
+  "homepage": "https://github.com/MadeSpark/dsh-context-preserve#readme",
+  "bugs": "https://github.com/MadeSpark/dsh-context-preserve/issues",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/preserve.test.mjs test/real-session.test.mjs",
+    "scan": "node tools/scan-session.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "meta": {
+    "title": "上下文保全",
+    "description": "把被失败回合吞掉的用户指令补写回会话历史：凡是在 user/message 落盘前失败的回合，指令都会在结束回合后写回并持久化。"
+  }
+}

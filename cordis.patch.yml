@@ -1,0 +1,4 @@
+# dsh-context-preserve: one Host row. No browser half - the repair is pure session history.
+- insert:
+    - id: dsh-context-preserve
+      name: '@local/dsh-context-preserve'
